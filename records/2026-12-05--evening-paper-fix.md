@@ -29,4 +29,4 @@ Founder, 5 Dec 2026: three Evening fixes on one new branch (not inside app-catch
 Daylight bars went from 233,225,207 to 234,227,210 (page 233,226,208): they now carry the same grain as the page. Daylight page text, layout and colours are unchanged; the grain sits at a fixed position instead of scrolling, so about 4 to 5 percent of pixels differ by more than 3 levels (largest difference 9) on the colophon.
 
 ## Verification
-`npm run check`: see the PR.
+`npm run check`: RESULT: PASS (axe 0 violations on all 11 pages at 390 and 1440 px; Lighthouse accessibility 100, best practices 100; 73 internal URLs returned 200; no console errors or overflow at 390 px). It was run on a clean clone of this branch on the founder's Mac mini, because Node 24 on the build box crashes in the check's HTTP client on main as well.
