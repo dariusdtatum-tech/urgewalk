@@ -20,7 +20,7 @@ a{color:inherit}
 .head{gap:12px;position:fixed;z-index:100;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px max(16px,env(safe-area-inset-left))}
 html:not(.opening) .head{background:linear-gradient(var(--wash),var(--wash)),var(--scan) 0 0/600px 600px,var(--paper);background-attachment:fixed;border-bottom:1px solid var(--rule)}
 .brand{white-space:nowrap;font:500 15px var(--serif);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.help{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);text-decoration:none;font:500 15px var(--serif);letter-spacing:.14em;text-transform:uppercase}
+.help{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:transparent;color:var(--ink);border:1px solid var(--rule);text-decoration:none;font:500 15px var(--serif);letter-spacing:.14em;text-transform:uppercase}
 .help b{font:500 14px var(--sans);letter-spacing:0}
 .nav{display:none}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:60px;z-index:200;background:var(--paper);padding:8px 12px}

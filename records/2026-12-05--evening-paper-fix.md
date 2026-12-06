@@ -13,6 +13,7 @@ Founder, 5 Dec 2026: three Evening fixes on one new branch (not inside app-catch
 - `assets/paper/paper-evening.webp`: re-cut (below), 1,434 B to 29,118 B.
 - `scripts/make-evening-paper.py` (new): the deterministic recipe for the tile, so it can be rebuilt.
 - `?v=r23` on every page and `sw.js` VERSION `uw-2026-12-05-r23` (main had `?v=r21` with VERSION r22; both are r23 now so returning visitors fetch the new stylesheet and tile).
+- `.help` pill: `background:transparent` so it no longer sits as a flat `--paper` patch on the now-textured header. Its border (`var(--rule)`) and text (`var(--ink)`) stay clearly readable in Daylight and Evening; ink-on-header contrast is about 13:1 by day and 14:1 by evening. Cache stays at r23.
 
 ## How the tile was made
 - Source: `assets/paper/paper-day.webp`, the 600 px tile cut from the 1922 Canson & Montgolfier sample-book scan (public domain). No larger scan is kept in the repo, so the daylight tile is the source. No generated or AI texture.
@@ -30,3 +31,6 @@ Daylight bars went from 233,225,207 to 234,227,210 (page 233,226,208): they now 
 
 ## Verification
 `npm run check`: RESULT: PASS (axe 0 violations on all 11 pages at 390 and 1440 px; Lighthouse accessibility 100, best practices 100; 73 internal URLs returned 200; no console errors or overflow at 390 px). It was run on a clean clone of this branch on the founder's Mac mini, because Node 24 on the build box crashes in the check's HTTP client on main as well.
+
+## Follow-up: Help pill (same PR)
+The `.help` pill still used `background:var(--paper)`, so in Evening it read as a flat patch slightly lighter than the textured header. It is now `background:transparent`. The border and the text stay clearly readable in both modes: ink-on-pill-paper contrast is 13.4:1 in Daylight and 14.1:1 in Evening (well above 4.5:1). Measured on the exported file, the paper inside the pill and the header around it agree to within 1 level (Evening phone: pill 35.4,31.0,24.7 against header 35.0,30.6,24.4, difference 0.4; Evening desktop difference 0.1). Cache stays at r23.
