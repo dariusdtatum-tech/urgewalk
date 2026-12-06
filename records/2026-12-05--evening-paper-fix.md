@@ -13,7 +13,7 @@ Founder, 5 Dec 2026: three Evening fixes on one new branch (not inside app-catch
 - `assets/paper/paper-evening.webp`: re-cut (below), 1,434 B to 29,118 B.
 - `scripts/make-evening-paper.py` (new): the deterministic recipe for the tile, so it can be rebuilt.
 - `?v=r23` on every page and `sw.js` VERSION `uw-2026-12-05-r23` (main had `?v=r21` with VERSION r22; both are r23 now so returning visitors fetch the new stylesheet and tile).
-- `.help` pill: `background:transparent` so it no longer sits as a flat `--paper` patch on the now-textured header. Its border (`var(--rule)`) and text (`var(--ink)`) stay clearly readable in Daylight and Evening; ink-on-header contrast is about 13:1 by day and 14:1 by evening. Cache stays at r23.
+- `.help` pill: `background:transparent` so it no longer sits as a flat `--paper` patch on the now-textured header. Its border (`var(--rule)`) and text (`var(--ink)`) stay clearly readable in Daylight and Evening; ink-on-header contrast is about 13:1 by day and 14:1 by evening. Cache stays at r23. Re-ran `npm run check` on a clean clone of this commit on the founder's Mac mini: RESULT: PASS (axe 0 violations, 22 runs; Lighthouse accessibility 100; 73 URLs 200; no console errors or overflow at 390 px).
 
 ## How the tile was made
 - Source: `assets/paper/paper-day.webp`, the 600 px tile cut from the 1922 Canson & Montgolfier sample-book scan (public domain). No larger scan is kept in the repo, so the daylight tile is the source. No generated or AI texture.
