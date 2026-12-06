@@ -22,6 +22,7 @@ html:not(.opening) .head{background:linear-gradient(var(--wash),var(--wash)),var
 .brand{white-space:nowrap;font:500 15px var(--serif);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .help{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:transparent;color:var(--ink);border:1px solid var(--rule);text-decoration:none;font:500 15px var(--serif);letter-spacing:.14em;text-transform:uppercase}
 .help b{font:500 14px var(--sans);letter-spacing:0}
+html.opening .help{background:var(--paper)}
 .nav{display:none}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:60px;z-index:200;background:var(--paper);padding:8px 12px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}

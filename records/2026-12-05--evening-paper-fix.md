@@ -34,3 +34,7 @@ Daylight bars went from 233,225,207 to 234,227,210 (page 233,226,208): they now 
 
 ## Follow-up: Help pill (same PR)
 The `.help` pill still used `background:var(--paper)`, so in Evening it read as a flat patch slightly lighter than the textured header. It is now `background:transparent`. The border and the text stay clearly readable in both modes: ink-on-pill-paper contrast is 13.4:1 in Daylight and 14.1:1 in Evening (well above 4.5:1). Measured on the exported file, the paper inside the pill and the header around it agree to within 1 level (Evening phone: pill 35.4,31.0,24.7 against header 35.0,30.6,24.4, difference 0.4; Evening desktop difference 0.1). Cache stays at r23.
+
+
+## Follow-up: Help pill during the opening (same PR)
+With the pill transparent, the first-visit home opening (`html.opening`, the cloth cover) left HELP 988 as dark ink on the dark green cloth, about 1.6:1 in Daylight. Added `html.opening .help{background:var(--paper)}` so the pill keeps a paper fill during the opening only, and stays transparent on the pages. Checked in a fresh session (no prior `uw-opened`) in Daylight and Evening, phone and desktop: during the opening the computed fill is `rgb(233, 225, 207)` by day and `rgb(39, 34, 27)` by evening, and ink-on-pill contrast is 13.2:1 and 13.5:1. After the opening, computed background is `rgba(0, 0, 0, 0)` again and the pill paper matches the header to within 1 level. Cache stays at r23.
