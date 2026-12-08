@@ -15,6 +15,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as sleep } from 'node:timers/promises';
+import { runWordGuard } from './word-guard.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const PHONE = { width: 390, height: 844 };
@@ -209,6 +210,30 @@ function runGmailGuard() {
     addFail(`Google mail address guard: ${hits.length} hit(s) in tracked files.`);
   } else {
     section(title, 'PASS: no Google mail address in tracked files (tooling files skipped).', false);
+  }
+}
+
+/* ---------- 6. Served-file word guard ---------- */
+function runServedWordGuard() {
+  const title = '6. Served-file word guard';
+  let report;
+  try {
+    report = runWordGuard(ROOT);
+  } catch (err) {
+    const msg = `Could not run word guard: ${err.message || err}`;
+    section(title, msg, true);
+    addFail(msg);
+    return;
+  }
+  if (report.hits.length) {
+    const body = [
+      `FAIL: ${report.hits.length} blocked phrase/price hit(s) in served files:`,
+      ...report.hits.map((h) => `  - ${h.file}:${h.line} [${h.rule}]`),
+    ].join('\n');
+    section(title, body, true);
+    addFail(`Served-file word guard: ${report.hits.length} hit(s).`);
+  } else {
+    section(title, `PASS: ${report.checkedCount} served file(s) clean (0 blocked words or prices).`, false);
   }
 }
 
@@ -583,6 +608,7 @@ async function main() {
 
   // Guard needs no server and is cheap; run it first so a clear failure is always reported.
   runGmailGuard();
+  runServedWordGuard();
 
   let server;
   let port;
