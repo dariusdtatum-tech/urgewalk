@@ -1,7 +1,7 @@
 // Urge Walk — offline (round 3, Nov 9 2026). The three tools keep working with no signal: Walk, Breathe and
 // Ground, with their styles, fonts and phone-size photographs in both lights. Pages are fetched fresh when
 // online (network first) so updates arrive; everything else is served from cache and refreshed behind.
-const VERSION = 'uw-2026-12-09-r24'
+const VERSION = 'uw-2026-12-09-r25'
 const CORE = [
   './', 'index.html', 'walk.html', 'breathe.html', 'ground.html', 'ride.html', 'support.html', 'privacy.html', 'terms.html', 'community.html',
   'site.js?v=r23', 'book.css?v=r23', 'book.js?v=r23', 'assets/paper/paper-day.webp', 'assets/paper/paper-evening.webp', 'assets/paper/cloth.svg', 'assets/motion/plate-coast.jpg', 'assets/motion/plate-coast-evening.jpg', 'tools.json', 'manifest.webmanifest',
