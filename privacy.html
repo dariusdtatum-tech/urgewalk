@@ -1,28 +1,78 @@
-<!doctype html><html lang="en" data-light="day"><head>
+<!doctype html>
+<html lang="en" data-paper="site" data-light="evening">
+<head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rgpZC3hHXdR47R2klULYIUTjIHxADsqSX92TtbF3W/Y='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<!-- pre-launch: remove at launch -->
-<meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#e9e1cf">
-<script>(function(d){var h=d.documentElement,l;try{l=localStorage.getItem('urgewalk.light')}catch(e){}if(l!=='day'&&l!=='evening'){var t=new Date().getHours();l=t>=5&&t<17?'day':'evening'}h.setAttribute('data-light',l);h.classList.add('js');try{var c=navigator.connection||{};if(/^\/(index\.html)?$/.test(location.pathname)&&!location.hash&&!c.saveData&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('uw-opened')){h.classList.add('opening');sessionStorage.setItem('uw-opened','1')}}catch(e){}})(document)</script>
-<title>Privacy Policy · Urge Walk</title><meta name="description" content="No account, no analytics. Your personal records stay on your iPhone and your Apple Watch.">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Urge Walk"><meta property="og:title" content="Privacy Policy · Urge Walk"><meta property="og:description" content="How the Urge Walk app handles your data.">
-<meta property="og:url" content="https://urgewalk.app/privacy.html"><link rel="canonical" href="https://urgewalk.app/privacy.html"><meta property="og:image" content="https://urgewalk.app/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Urges pass, like waves. Urge Walk, a calm iPhone app, coming soon, with its first screen, You’re here., over the sea."><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="assets/icon-hs5.svg"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32-hs5.png"><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16-hs5.png"><link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-hs5.png">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-latin-300-normal.woff2" crossorigin>
-<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Urge Walk"><meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="book.css?v=r23"><script src="book.js?v=r23" defer></script><script src="site.js?v=r23" defer></script>
-</head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="head"><a class="brand" href="index.html">Urge Walk</a>
-<nav class="nav" aria-label="Pages"><a href="index.html#plates">The book</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
-<a class="help" href="#help"><span>Help</span><b>988</b></a></header>
-<main id="main" class="page read">
-<div class="leafhead"><p class="cap">Urge Walk · Privacy</p><h1 id="page-h">Privacy Policy</h1></div>
-<article class="reading" aria-labelledby="page-h"><p class="meta">Effective date: October 9, 2026 · Last updated: December 7, 2026</p>
-<div class="notice"><strong>The short version:</strong> No account, no analytics. Personal recovery records stay on your iPhone and your Apple Watch, always (see Apple Watch, below). We don’t collect your records, and we never sell them.</div>
+<title>Privacy Policy · Urge Walk</title>
+<meta name="description" content="Urge Walk has no account and no analytics. Your records stay on your iPhone and Apple Watch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy · Urge Walk">
+<meta property="og:description" content="Urge Walk has no account and no analytics. Your records stay on your iPhone and Apple Watch.">
+
+<link rel="icon" type="image/svg+xml" href="./assets/icon-hs5.svg">
+<script>
+(() => {
+  const h = document.documentElement; h.classList.add('js');
+  const q = new URLSearchParams(location.search).get('light');
+  const hr = new Date().getHours();
+  h.setAttribute('data-light', q === 'day' || q === 'evening' ? q : (hr >= 5 && hr < 17 ? 'day' : 'evening'));
+})();
+</script>
+<link rel="stylesheet" href="./site-2.0.css?v=20261210d">
+<link rel="stylesheet" href="./tools.css?v=20261210d">
+<script src="./tools.js?v=20261210d" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to Privacy Policy</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./index.html">
+      <img class="brand-icon" src="./assets/icon-hs5.svg" width="26" height="26" alt="">
+      <span class="brand-name">Urge Walk</span>
+    </a>
+    <nav class="desk-nav" aria-label="Tools">
+      <a href="./ride.html">Ride it out</a>
+      <a href="./walk.html">Walk</a>
+      <a href="./breathe.html">Breathe</a>
+      <a href="./ground.html">Ground</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="pill-toggle js-only" id="lightToggle">
+        <span class="dot" aria-hidden="true"></span><span class="vh">Light: </span><span id="lightLabel">Dusk</span>
+      </button>
+      <details class="mob-menu">
+        <summary>Tools</summary>
+        <nav class="mob-sheet" aria-label="Tools">
+          <a href="./index.html">Home</a>
+          <a href="./ride.html">Ride it out</a>
+          <a href="./walk.html">Walk</a>
+          <a href="./breathe.html">Breathe</a>
+          <a href="./ground.html">Ground</a>
+          <a href="./support.html">Support</a>
+        </nav>
+      </details>
+      <a class="lifeline-pill" href="#help" aria-label="Help 988 Lifeline"><span>Help</span> <strong class="num">988</strong></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="shell">
+  <div class="tool-page read-page privacy">
+    <figure class="tool-plate" role="img" aria-label="The Shelter, a private room looking out to sea">
+      <img class="is-day" src="./assets/motion/book/shelter.jpg" alt="" decoding="async">
+      <img class="is-evening" src="./assets/motion/book/shelter-evening.jpg" alt="" decoding="async">
+      <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture
+        data-day="./assets/motion/book/shelter.mp4" data-evening="./assets/motion/book/shelter-evening.mp4"></video>
+      <span class="aperture-badge">The Shelter · Privacy</span>
+    </figure>
+    <div class="tool-body read-body">
+      <p class="kicker">Urge Walk · Privacy</p>
+      <h1 id="page-h">Privacy Policy</h1>
+      <article class="read" aria-labelledby="page-h">
+<p class="meta">Effective date: October 9, 2026 · Last updated: December 7, 2026</p>
+<div class="read-notice"><strong>The short version:</strong> No account, no analytics. Personal recovery records stay on your iPhone and your Apple Watch, always (see Apple Watch, below). We don’t collect your records, and we never sell them.</div>
 <h2>What the app stores</h2>
 <p>A fresh install starts empty. As you use Urge Walk, it saves the following <strong>only on your device</strong>:</p>
 <ul><li>The habits you track (a name, a start date, and any resets)</li><li>The urges you ride out: walks, breathing and grounding sessions, and quick logs, with times, how it went, and any note</li><li>Daily check-ins, and any tags you add to an urge (the Urge Map)</li><li>Journal entries (title, text, and an optional mood)</li><li>Your reasons: what you write, and any photo or voice note you add</li><li>Trusted contacts: up to three names and numbers, and the message you choose</li><li>Your setup answers, and your anchor if you write one (a sentence to come back to)</li><li>Money kept, if you turn it on: an amount for each urge and a goal</li><li>Milestones you reach</li><li>Your settings, such as walk length, Island light, sounds and reminders</li><li>A crisis number, only if you type one in yourself</li></ul>
@@ -48,7 +98,7 @@
 <h2>Community and Discord</h2>
 <p>Community is optional. Tapping “Join on Discord” opens our Discord invite (<a href="https://discord.gg/AAgaXxk43C">discord.gg/AAgaXxk43C</a>). Discord is a separate service, and once you leave the app, Discord’s own privacy policy and terms apply. Urge Walk shares nothing with Discord.</p>
 <h2>Support link</h2>
-<p>The “Support Urge Walk” link in this website’s footer opens Buy Me a Coffee (<a href="https://buymeacoffee.com/urgewalk">buymeacoffee.com/urgewalk</a>). Buy Me a Coffee is a separate service, and once you leave this site, its own privacy policy and terms apply. Urge Walk shares nothing with Buy Me a Coffee.</p>
+<p>The “Buy a coffee” link in this website’s footer opens Buy Me a Coffee (<a href="https://buymeacoffee.com/urgewalk">buymeacoffee.com/urgewalk</a>). Buy Me a Coffee is a separate service, and once you leave this site, its own privacy policy and terms apply. Urge Walk shares nothing with Buy Me a Coffee.</p>
 <h2>Sharing and selling</h2>
 <p>We don’t sell, rent, or share your records. We can’t: they stay on your iPhone and your Apple Watch, and never reach us.</p>
 <h2>How long data is kept</h2>
@@ -60,16 +110,41 @@
 <h2>Age</h2>
 <p>Urge Walk is for adults 18 and older, and asks you to confirm your age during setup. We do not collect information from anyone.</p>
 <h2>This website</h2>
-<p>This site is hosted on GitHub Pages. The domain is registered with Cloudflare, which also runs its DNS. It sets no cookies and uses no analytics. It remembers your Daylight or Evening and Motion choices in your own browser, and keeps the Walk, Breathe and Ground pages for offline use; none of this is sent anywhere. Links from this site to other sites don’t tell them you came from here. If you email us, we see your email address. GitHub may keep standard server logs (such as IP addresses) for security; see GitHub’s privacy statement.</p>
+<p>This site is hosted on GitHub Pages. The domain is registered with Cloudflare, which also runs its DNS. It sets no cookies and uses no analytics. It stores nothing in your browser: your Daylight or Dusk choice lasts only while the page is open. Links from this site to other sites don’t tell them you came from here. If you email us, we see your email address. GitHub may keep standard server logs (such as IP addresses) for security; see GitHub’s privacy statement.</p>
 <h2>Changes</h2>
 <p>If this policy changes, we’ll update this page and the date above. If the app ever starts collecting data or asking for new permissions, we’ll update this page before that version is released.</p>
 <h2>Contact</h2>
-<p>Questions? Email <a href="mailto:hello@urgewalk.app">hello@urgewalk.app</a>.</p></article>
+<p>Questions? Email <a href="mailto:hello@urgewalk.app">hello@urgewalk.app</a>.</p>
+      </article>
+      <p class="tool-more">Want Urge Walk on your phone? <a href="https://apps.apple.com/app/id6835638172">Get it on the App Store</a>. Free, no account, and your records stay on your iPhone and Apple Watch.</p>
+    </div>
+  </div>
+
+  <section class="tool-help" id="help" aria-labelledby="help-h">
+    <div class="safety-box" role="region">
+      <p class="kicker">If it is more than an urge</p>
+      <h2 id="help-h">Urge Walk is not medical care or a crisis service.</h2>
+      <p>For adults 18 and older. In the US, call or text <a href="tel:988"><strong class="num">988</strong></a> to reach the <strong>988 Lifeline</strong>, free and available 24/7. Outside the US, find local support at <a href="https://findahelpline.com/">findahelpline.com</a>. In an emergency, call your local emergency number.</p>
+    </div>
+  </section>
+
+  <footer class="footer-bar">
+    <span>© 2026 Urge Walk · Made by Darius Tatum</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="./index.html">Home</a>
+      <a href="./ride.html">Ride it out</a>
+      <a href="./walk.html">Walk</a>
+      <a href="./breathe.html">Breathe</a>
+      <a href="./ground.html">Ground</a>
+      <a href="./community.html">Community</a>
+      <a href="./helpers.html">For helpers</a>
+      <a href="./premium.html">Premium</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./support.html">Support</a>
+      <a href="https://buymeacoffee.com/urgewalk">Buy a coffee</a>
+    </nav>
+  </footer>
 </main>
-<section class="wall" id="help" aria-labelledby="help-h"><p class="cap" id="help-h">Help</p>
-<p>Urge Walk is not a crisis service and isn’t a substitute for professional care. In the US, call or text <a href="tel:988"><b>988</b></a> any time (988 Lifeline, 24/7). Elsewhere, <a href="https://findahelpline.com/">findahelpline.com</a>. In an emergency, call your local emergency number.</p></section>
-<footer><p>Urge Walk · a calm tool for adults, 18 and older, coming to iPhone and Apple Watch. Not medical care and not a crisis service: in the US, call or text <a href="tel:988">988</a>.</p>
-<nav aria-label="More"><a href="walk.html">Walk</a><a href="breathe.html">Breathe</a><a href="ground.html">Ground</a><a href="ride.html">Ride it out</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="helpers.html">For helpers</a><a href="premium.html">Premium</a><a href="community.html">Community</a><a href="https://buymeacoffee.com/urgewalk">Buy a coffee</a><a href="mailto:hello@urgewalk.app">hello@urgewalk.app</a></nav>
-<div class="light-switch" role="group" aria-label="Island light"><button type="button" data-light="day" aria-pressed="true">Daylight</button><button type="button" data-light="evening" aria-pressed="false">Evening</button></div>
-<p>© 2026 · Made by Darius Tatum · Photography and footage: <a href="https://elements.envato.com/">Envato</a>, <a href="https://www.pexels.com/">Pexels</a>, <a href="https://pixabay.com/">Pixabay</a> and <a href="https://unsplash.com/">Unsplash</a> · Paper: 1922 Canson &amp; Montgolfier sample book, public domain · Sounds in the app: <a href="https://pixabay.com/">Pixabay</a>, and <a href="https://bigsoundbank.com/">BigSoundBank by Joseph Sardin</a> (CC0)</p></footer>
-</body></html>
+</body>
+</html>

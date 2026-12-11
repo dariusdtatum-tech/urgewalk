@@ -1,27 +1,77 @@
-<!doctype html><html lang="en" data-light="day"><head>
+<!doctype html>
+<html lang="en" data-paper="site" data-light="evening">
+<head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rgpZC3hHXdR47R2klULYIUTjIHxADsqSX92TtbF3W/Y='; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<!-- pre-launch: remove at launch -->
-<meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#e9e1cf">
-<script>(function(d){var h=d.documentElement,l;try{l=localStorage.getItem('urgewalk.light')}catch(e){}if(l!=='day'&&l!=='evening'){var t=new Date().getHours();l=t>=5&&t<17?'day':'evening'}h.setAttribute('data-light',l);h.classList.add('js');try{var c=navigator.connection||{};if(/^\/(index\.html)?$/.test(location.pathname)&&!location.hash&&!c.saveData&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('uw-opened')){h.classList.add('opening');sessionStorage.setItem('uw-opened','1')}}catch(e){}})(document)</script>
-<title>If someone reaches out to you · Urge Walk</title><meta name="description" content="A short, calm guide for trusted contacts of someone using Urge Walk: what a text from them means, what helps, and when to call 988.">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Urge Walk"><meta property="og:title" content="If someone reaches out to you · Urge Walk"><meta property="og:description" content="A short, calm guide for trusted contacts of someone using Urge Walk.">
-<meta property="og:url" content="https://urgewalk.app/helpers.html"><link rel="canonical" href="https://urgewalk.app/helpers.html"><meta property="og:image" content="https://urgewalk.app/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Urges pass, like waves. Urge Walk, a calm iPhone app, coming soon, with its first screen, You’re here., over the sea."><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="assets/icon-hs5.svg"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32-hs5.png"><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16-hs5.png"><link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-hs5.png">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-latin-300-normal.woff2" crossorigin>
-<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Urge Walk"><meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="book.css?v=r23"><script src="book.js?v=r23" defer></script><script src="site.js?v=r23" defer></script>
-</head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="head"><a class="brand" href="index.html">Urge Walk</a>
-<nav class="nav" aria-label="Pages"><a href="index.html#plates">The book</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
-<a class="help" href="#help"><span>Help</span><b>988</b></a></header>
-<main id="main" class="page read">
-<div class="leafhead"><p class="cap">Urge Walk · For helpers</p><h1 id="page-h">If someone reaches out</h1></div>
-<article class="reading" aria-labelledby="page-h"><p class="lead">Someone who trusts you may send you a message during a hard moment. Here’s a short, plain guide to being there for them.</p>
+<title>If someone reaches out · Urge Walk</title>
+<meta name="description" content="A short, plain guide for anyone an Urge Walk user trusts to text in a hard moment.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="If someone reaches out · Urge Walk">
+<meta property="og:description" content="A short, plain guide for anyone an Urge Walk user trusts to text in a hard moment.">
+
+<link rel="icon" type="image/svg+xml" href="./assets/icon-hs5.svg">
+<script>
+(() => {
+  const h = document.documentElement; h.classList.add('js');
+  const q = new URLSearchParams(location.search).get('light');
+  const hr = new Date().getHours();
+  h.setAttribute('data-light', q === 'day' || q === 'evening' ? q : (hr >= 5 && hr < 17 ? 'day' : 'evening'));
+})();
+</script>
+<link rel="stylesheet" href="./site-2.0.css?v=20261210d">
+<link rel="stylesheet" href="./tools.css?v=20261210d">
+<script src="./tools.js?v=20261210d" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to If someone reaches out</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./index.html">
+      <img class="brand-icon" src="./assets/icon-hs5.svg" width="26" height="26" alt="">
+      <span class="brand-name">Urge Walk</span>
+    </a>
+    <nav class="desk-nav" aria-label="Tools">
+      <a href="./ride.html">Ride it out</a>
+      <a href="./walk.html">Walk</a>
+      <a href="./breathe.html">Breathe</a>
+      <a href="./ground.html">Ground</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="pill-toggle js-only" id="lightToggle">
+        <span class="dot" aria-hidden="true"></span><span class="vh">Light: </span><span id="lightLabel">Dusk</span>
+      </button>
+      <details class="mob-menu">
+        <summary>Tools</summary>
+        <nav class="mob-sheet" aria-label="Tools">
+          <a href="./index.html">Home</a>
+          <a href="./ride.html">Ride it out</a>
+          <a href="./walk.html">Walk</a>
+          <a href="./breathe.html">Breathe</a>
+          <a href="./ground.html">Ground</a>
+          <a href="./support.html">Support</a>
+        </nav>
+      </details>
+      <a class="lifeline-pill" href="#help" aria-label="Help 988 Lifeline"><span>Help</span> <strong class="num">988</strong></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="shell">
+  <div class="tool-page read-page helpers">
+    <figure class="tool-plate" role="img" aria-label="The Cove, a sheltered place to stay a while">
+      <img class="is-day" src="./assets/motion/book/cove.jpg" alt="" decoding="async">
+      <img class="is-evening" src="./assets/motion/book/cove-evening.jpg" alt="" decoding="async">
+      <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture
+        data-day="./assets/motion/book/cove.mp4" data-evening="./assets/motion/book/cove-evening.mp4"></video>
+      <span class="aperture-badge">The Cove · For helpers</span>
+    </figure>
+    <div class="tool-body read-body">
+      <p class="kicker">Urge Walk · For helpers</p>
+      <h1 id="page-h">If someone reaches out</h1>
+      <article class="read" aria-labelledby="page-h">
+<p class="lead">Someone who trusts you may send you a message during a hard moment. Here’s a short, plain guide to being there for them.</p>
 <p class="caption">This is general guidance, not professional or medical advice.</p>
 <h2>What a “rough moment” text usually means</h2>
 <p>They’re riding out an urge and want some company for a hard few minutes. They usually aren’t asking you to fix anything. Hearing from you is often enough.</p>
@@ -29,7 +79,7 @@
 <ul>
 <li>Reply, or call back, if you can. A short message counts.</li>
 <li>Listen more than you talk.</li>
-<li>Stay calm and kind. Your steadiness helps.</li>
+<li>Stay calm and kind. Your steadiness can help.</li>
 <li>Ask what would help right now.</li>
 <li>Offer to walk or talk with them for a few minutes.</li>
 <li>Check in later to see how they’re doing.</li>
@@ -43,14 +93,39 @@
 <h2>It’s okay to set limits</h2>
 <p>You don’t have to be available all the time. It’s fine to say, “I can’t talk right now, but I’m free at 7.” Being honest about when you can be there is still a kind answer.</p>
 <h2>When to get more help</h2>
-<p>If they talk about hurting themselves, or you think they’re in danger, get help right away.</p>
-<div class="notice">Call or text <strong><a href="tel:988">988</a></strong> (988 Lifeline, US, 24/7). In an emergency, call <strong><a href="tel:911">911</a></strong>. For substance use or mental health treatment referrals, the <strong>SAMHSA National Helpline</strong> is <strong><a href="tel:18006624357">1-800-662-4357</a></strong> (free, confidential, 24/7). Urge Walk is not a crisis service.</div>
-<p>Thank you for being someone they trust.</p></article>
+<p>If you think they’re in danger or in crisis, get help right away.</p>
+<div class="read-notice">Call or text <strong><a href="tel:988">988</a></strong> (988 Lifeline, US, 24/7). In an emergency, call <strong><a href="tel:911">911</a></strong>. For substance use or mental health treatment referrals, the <strong>SAMHSA National Helpline</strong> is <strong><a href="tel:18006624357">1-800-662-4357</a></strong> (free, confidential, 24/7). Urge Walk is not a crisis service.</div>
+<p>Thank you for being someone they trust.</p>
+      </article>
+      <p class="tool-more">Want Urge Walk on your phone? <a href="https://apps.apple.com/app/id6835638172">Get it on the App Store</a>. Free, no account, and your records stay on your iPhone and Apple Watch.</p>
+    </div>
+  </div>
+
+  <section class="tool-help" id="help" aria-labelledby="help-h">
+    <div class="safety-box" role="region">
+      <p class="kicker">If it is more than an urge</p>
+      <h2 id="help-h">Urge Walk is not medical care or a crisis service.</h2>
+      <p>For adults 18 and older. In the US, call or text <a href="tel:988"><strong class="num">988</strong></a> to reach the <strong>988 Lifeline</strong>, free and available 24/7. Outside the US, find local support at <a href="https://findahelpline.com/">findahelpline.com</a>. In an emergency, call your local emergency number.</p>
+    </div>
+  </section>
+
+  <footer class="footer-bar">
+    <span>© 2026 Urge Walk · Made by Darius Tatum</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="./index.html">Home</a>
+      <a href="./ride.html">Ride it out</a>
+      <a href="./walk.html">Walk</a>
+      <a href="./breathe.html">Breathe</a>
+      <a href="./ground.html">Ground</a>
+      <a href="./community.html">Community</a>
+      <a href="./helpers.html">For helpers</a>
+      <a href="./premium.html">Premium</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./support.html">Support</a>
+      <a href="https://buymeacoffee.com/urgewalk">Buy a coffee</a>
+    </nav>
+  </footer>
 </main>
-<section class="wall" id="help" aria-labelledby="help-h"><p class="cap" id="help-h">Help</p>
-<p>Urge Walk is not a crisis service and isn’t a substitute for professional care. In the US, call or text <a href="tel:988"><b>988</b></a> any time (988 Lifeline, 24/7). Elsewhere, <a href="https://findahelpline.com/">findahelpline.com</a>. In an emergency, call your local emergency number.</p></section>
-<footer><p>Urge Walk · a calm tool for adults, 18 and older, coming to iPhone and Apple Watch. Not medical care and not a crisis service: in the US, call or text <a href="tel:988">988</a>.</p>
-<nav aria-label="More"><a href="walk.html">Walk</a><a href="breathe.html">Breathe</a><a href="ground.html">Ground</a><a href="ride.html">Ride it out</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="helpers.html">For helpers</a><a href="premium.html">Premium</a><a href="community.html">Community</a><a href="https://buymeacoffee.com/urgewalk">Buy a coffee</a><a href="mailto:hello@urgewalk.app">hello@urgewalk.app</a></nav>
-<div class="light-switch" role="group" aria-label="Island light"><button type="button" data-light="day" aria-pressed="true">Daylight</button><button type="button" data-light="evening" aria-pressed="false">Evening</button></div>
-<p>© 2026 · Made by Darius Tatum · Photography and footage: <a href="https://elements.envato.com/">Envato</a>, <a href="https://www.pexels.com/">Pexels</a>, <a href="https://pixabay.com/">Pixabay</a> and <a href="https://unsplash.com/">Unsplash</a> · Paper: 1922 Canson &amp; Montgolfier sample book, public domain · Sounds in the app: <a href="https://pixabay.com/">Pixabay</a>, and <a href="https://bigsoundbank.com/">BigSoundBank by Joseph Sardin</a> (CC0)</p></footer>
-</body></html>
+</body>
+</html>
