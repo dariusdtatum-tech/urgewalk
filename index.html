@@ -47,9 +47,9 @@
     </nav>
 
     <div class="top-actions">
-      <button type="button" class="pill-toggle js-only" id="lightToggle" aria-label="Switch between evening and daylight">
+      <button type="button" class="pill-toggle js-only" id="lightToggle">
         <span class="dot" aria-hidden="true"></span>
-        <span id="lightLabel">Dusk</span>
+        <span class="vh">Light: </span><span id="lightLabel">Dusk</span>
       </button>
 
       <details class="mob-menu">
@@ -65,7 +65,7 @@
         </nav>
       </details>
 
-      <a class="lifeline-pill" href="#help" aria-label="Crisis help: 988 Lifeline">
+      <a class="lifeline-pill" href="#help" aria-label="Help 988 Lifeline">
         <span>Help</span>
         <strong class="num">988</strong>
       </a>
@@ -246,7 +246,7 @@
 
     <div class="doors-stage">
       <!-- Door 01: Walk (Plate II · The Path Ahead) -->
-      <article class="door-panel is-active" id="panel-walk" role="tabpanel" aria-labelledby="tab-walk">
+      <div class="door-panel is-active" id="panel-walk" role="tabpanel" aria-labelledby="tab-walk">
         <div class="door-visual">
           <div class="media-backdrop">
             <img class="is-day" src="./assets/motion/book/path.jpg" alt="Sunlight along a shoreline path" loading="lazy">
@@ -279,10 +279,10 @@
             <div><span>When you finish</span>Passed · Eased · Stayed</div>
           </div>
         </div>
-      </article>
+      </div>
 
       <!-- Door 02: Breathe (Plate III · The Still Pool + Stillroom 4-3-6 Dial) -->
-      <article class="door-panel" id="panel-breathe" role="tabpanel" aria-labelledby="tab-breathe">
+      <div class="door-panel" id="panel-breathe" role="tabpanel" aria-labelledby="tab-breathe">
         <div class="door-visual">
           <div class="media-backdrop">
             <img class="is-day" src="./assets/motion/book/inlet.jpg" alt="Trees mirrored in still water" loading="lazy">
@@ -332,10 +332,10 @@
             <div><span>Cadence</span>4 in · 3 hold · 6 out</div>
           </div>
         </div>
-      </article>
+      </div>
 
       <!-- Door 03: Ground (Plate IV · The Shore) -->
-      <article class="door-panel" id="panel-ground" role="tabpanel" aria-labelledby="tab-ground">
+      <div class="door-panel" id="panel-ground" role="tabpanel" aria-labelledby="tab-ground">
         <div class="door-visual">
           <div class="media-backdrop">
             <img class="is-day" src="./assets/motion/book/shore.jpg" alt="Clear water washing over shore stones" loading="lazy">
@@ -376,10 +376,10 @@
             <div><span>Privacy</span>Nothing typed leaves your device</div>
           </div>
         </div>
-      </article>
+      </div>
 
       <!-- Door 04: Stay a while (Plate V · The Cove) -->
-      <article class="door-panel" id="panel-cove" role="tabpanel" aria-labelledby="tab-cove">
+      <div class="door-panel" id="panel-cove" role="tabpanel" aria-labelledby="tab-cove">
         <div class="door-visual">
           <div class="media-backdrop">
             <img class="is-day" src="./assets/motion/book/cove.jpg" alt="Gentle sea water in a sheltered cove" loading="lazy">
@@ -408,7 +408,7 @@
             <div><span>Quick log</span>Just log it (up to 14 days back)</div>
           </div>
         </div>
-      </article>
+      </div>
     </div>
   </section>
 
@@ -657,36 +657,36 @@
         <p style="margin:0;font-size:14px;color:var(--muted);">Alongside the free <strong style="color:var(--ink);">Field Book</strong>, Premium unlocks three seasonal paper stocks, three matched Hag Stone app icons, and three seasonal worlds—<strong style="color:var(--ink);">Autumn</strong>, <strong style="color:var(--ink);">Harbour</strong>, and <strong style="color:var(--ink);">Winter</strong>—for day and evening. Plans for your country are shown inside the app.</p>
 
         <div class="extras-shelf" role="group" aria-label="Try a 1.0 paper stock on this page">
-          <button type="button" class="paper-card is-fieldbook" data-setpaper="fieldbook" aria-pressed="false" aria-label="Try the Field Book paper on this page">
-            <img class="is-day" src="./assets/icons/fieldbook-day.png" width="48" height="48" alt="Field Book day app icon" loading="lazy">
-            <img class="is-evening" src="./assets/icons/fieldbook-evening.png" width="48" height="48" alt="Field Book evening app icon" loading="lazy">
+          <button type="button" class="paper-card is-fieldbook" data-setpaper="fieldbook" aria-pressed="false">
+            <img class="is-day" src="./assets/icons/fieldbook-day.png" width="48" height="48" alt="" loading="lazy">
+            <img class="is-evening" src="./assets/icons/fieldbook-evening.png" width="48" height="48" alt="" loading="lazy">
             <div class="paper-card-info">
               <strong>Field Book</strong>
               <span>Base · Included free</span>
             </div>
           </button>
 
-          <button type="button" class="paper-card is-autumn" data-setpaper="autumn" aria-pressed="false" aria-label="Try the Autumn paper on this page">
-            <img class="is-day" src="./assets/icons/autumn-day.png" width="48" height="48" alt="Autumn day app icon" loading="lazy">
-            <img class="is-evening" src="./assets/icons/autumn-evening.png" width="48" height="48" alt="Autumn evening app icon" loading="lazy">
+          <button type="button" class="paper-card is-autumn" data-setpaper="autumn" aria-pressed="false">
+            <img class="is-day" src="./assets/icons/autumn-day.png" width="48" height="48" alt="" loading="lazy">
+            <img class="is-evening" src="./assets/icons/autumn-evening.png" width="48" height="48" alt="" loading="lazy">
             <div class="paper-card-info">
               <strong>Autumn</strong>
               <span>Paper, icon &amp; world</span>
             </div>
           </button>
 
-          <button type="button" class="paper-card is-harbour" data-setpaper="harbour" aria-pressed="false" aria-label="Try the Harbour paper on this page">
-            <img class="is-day" src="./assets/icons/harbour-day.png" width="48" height="48" alt="Harbour day app icon" loading="lazy">
-            <img class="is-evening" src="./assets/icons/harbour-evening.png" width="48" height="48" alt="Harbour evening app icon" loading="lazy">
+          <button type="button" class="paper-card is-harbour" data-setpaper="harbour" aria-pressed="false">
+            <img class="is-day" src="./assets/icons/harbour-day.png" width="48" height="48" alt="" loading="lazy">
+            <img class="is-evening" src="./assets/icons/harbour-evening.png" width="48" height="48" alt="" loading="lazy">
             <div class="paper-card-info">
               <strong>Harbour</strong>
               <span>Paper, icon &amp; world</span>
             </div>
           </button>
 
-          <button type="button" class="paper-card is-winter" data-setpaper="winter" aria-pressed="false" aria-label="Try the Winter paper on this page">
-            <img class="is-day" src="./assets/icons/winter-day.png" width="48" height="48" alt="Winter day app icon" loading="lazy">
-            <img class="is-evening" src="./assets/icons/winter-evening.png" width="48" height="48" alt="Winter evening app icon" loading="lazy">
+          <button type="button" class="paper-card is-winter" data-setpaper="winter" aria-pressed="false">
+            <img class="is-day" src="./assets/icons/winter-day.png" width="48" height="48" alt="" loading="lazy">
+            <img class="is-evening" src="./assets/icons/winter-evening.png" width="48" height="48" alt="" loading="lazy">
             <div class="paper-card-info">
               <strong>Winter</strong>
               <span>Paper, icon &amp; world</span>
