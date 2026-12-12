@@ -1,4 +1,4 @@
-/* Site 2.0 tool pages: Ride it out, Walk, Breathe, Ground.
+/* Site 2.0 tool pages: Walk, Breathe, Ground.
    Built on site-2.0.css tokens (Claude, 10 Dec 2026, D366). The place photo sits beside the tool on wide
    screens and above it on phones, as the home page's door panels do. */
 
@@ -67,23 +67,6 @@ html[data-light="evening"] .tool-plate .is-day { display: none; }
 }
 .tool-more a { color: var(--ink); }
 
-/* Ride it out: the 90-second wave, drawn as the home page draws it */
-.ride-wave { position: relative; }
-.ride-wave svg { width: 100%; height: 150px; display: block; overflow: visible; }
-.ride-wave .all { fill: none; stroke: var(--ink); stroke-opacity: 0.3; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
-.ride-wave .trace { fill: none; stroke: var(--sea); stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.ride-wave .area { fill: var(--sea-soft); }
-.ride-dot {
-  position: absolute;
-  width: 12px; height: 12px;
-  margin: -6px 0 0 -6px;
-  border-radius: 50%;
-  background: var(--ink);
-  box-shadow: 0 0 0 3px var(--sea);
-  left: 0; top: 98%;
-}
-.ride-scale { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
-.ride-clock { font-family: var(--mono); color: var(--sea); font-size: 18px; margin: 0; }
 
 /* Walk */
 .walk-lengths { display: flex; flex-wrap: wrap; gap: 8px; }
