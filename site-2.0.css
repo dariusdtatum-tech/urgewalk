@@ -514,6 +514,7 @@ html:not(.js) video.loop-vid { display: none !important; }
 .hero-title {
   font-size: clamp(2.05rem, 4.3vw, 4.3rem);
   line-height: 1.02;
+  text-wrap: balance; /* keeps "urge." from sitting alone on the last line */
 }
 
 .hero-lede {
