@@ -485,14 +485,14 @@ html:not(.js) video.loop-vid { display: none !important; }
   scroll-margin-top: 56px;
 }
 
-/* ---------- HERO: Lean Phone Screen 1 (<=650px) + Screen 2 Wave ---------- */
+/* ---------- HERO ---------- */
 .hero {
   display: grid;
   grid-template-columns: 1fr;
   grid-template-areas:
     "copy"
     "portal"
-    "wave";
+    "trust";
 }
 
 .hero-copy {
@@ -514,6 +514,7 @@ html:not(.js) video.loop-vid { display: none !important; }
 .hero-title {
   font-size: clamp(2.05rem, 4.3vw, 4.3rem);
   line-height: 1.02;
+  text-wrap: balance; /* keeps "urge." from sitting alone on the last line */
 }
 
 .hero-lede {
@@ -769,14 +770,11 @@ html[data-light="evening"] .is-coast-crop video {
   filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.5));
 }
 
-/* ---------- Screen 2 on Phone / Bottom-Right on Desktop: 90-Second Ink Wave ---------- */
-.hero-wave {
-  grid-area: wave;
-  padding: 20px 16px 24px;
+/* ---------- Phone only: the trust line under the hero ---------- */
+.hero-trust {
+  grid-area: trust;
+  padding: 14px 16px 18px;
   border-top: 1px solid var(--line);
-  scroll-margin-top: 52px;
-  display: grid;
-  gap: 12px;
 }
 
 .mobile-trust-bar {
@@ -785,134 +783,6 @@ html[data-light="evening"] .is-coast-crop video {
   gap: 4px 10px;
   font-size: 11.5px;
   color: var(--faint);
-}
-
-.wave-sill {
-  border-radius: 18px;
-  border: 1px solid var(--line-strong);
-  background: var(--bg-elev);
-  padding: 16px;
-  display: grid;
-  gap: 12px;
-}
-
-.wave-top {
-  display: grid;
-  gap: 10px;
-}
-
-.wave-phase {
-  font-size: 14.5px;
-  line-height: 1.45;
-  color: var(--ink);
-  font-weight: 400;
-  margin: 0;
-}
-
-.wave-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.wave-btn-group {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.wave-start-btn {
-  min-height: 40px;
-  padding: 0 18px;
-}
-
-.wave-clock {
-  font-family: var(--mono);
-  font-size: 15px;
-  color: var(--sea);
-  letter-spacing: 0.04em;
-  flex-shrink: 0;
-}
-
-.wave-graph-wrap {
-  position: relative;
-  height: 82px;
-}
-
-.wave-svg {
-  width: 100%;
-  height: 82px;
-  overflow: visible;
-}
-
-.wave-ink {
-  fill: var(--ink);
-  fill-opacity: 0.62;
-}
-
-/* Geometry only: the bead and the progress stroke follow this line */
-.wave-track {
-  fill: none;
-  stroke: none;
-}
-
-.wave-progress {
-  fill: none;
-  stroke: var(--sea);
-  stroke-width: 2.2;
-  stroke-opacity: 0.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.wave-bead {
-  fill: var(--ink);
-  stroke: var(--sea);
-  stroke-width: 2.8;
-}
-
-.wave-scrub {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: pointer;
-  margin: 0;
-}
-html:not(.js) .wave-scrub { display: none !important; }
-
-.wave-labels {
-  display: flex;
-  justify-content: space-between;
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--faint);
-}
-
-.nojs-wave-note {
-  margin: 0;
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.wave-checkin {
-  display: none;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding-top: 10px;
-  border-top: 1px solid var(--line);
-  font-size: 12.5px;
-}
-.wave-checkin.is-open { display: flex; }
-
-.checkin-btns {
-  display: flex;
-  gap: 6px;
 }
 
 .chip-btn {
@@ -1662,10 +1532,7 @@ html[data-light="evening"] .paper-card.is-winter    { background: #0b2128; color
 
   .hero {
     grid-template-columns: 1.03fr 0.97fr;
-    grid-template-rows: 1fr auto;
-    grid-template-areas:
-      "copy portal"
-      "copy wave";
+    grid-template-areas: "copy portal";
     min-height: min(818px, calc(100svh - 55px));
   }
 
@@ -1676,7 +1543,7 @@ html[data-light="evening"] .paper-card.is-winter    { background: #0b2128; color
     gap: 36px;
   }
   .desktop-only-meta { display: block; }
-  .mobile-trust-bar { display: none; }
+  .hero-trust { display: none; }
 
   .hero-lede {
     font-size: 16.5px;
@@ -1702,10 +1569,6 @@ html[data-light="evening"] .paper-card.is-winter    { background: #0b2128; color
   .aperture-card .iphone-screen { border-radius: 22px; }
   .aperture-card .watch-mini { width: 110px; }
 
-  .hero-wave {
-    border-top: none;
-    padding: 0 32px 24px;
-  }
 
   .sec-head {
     padding: 50px 44px 32px;

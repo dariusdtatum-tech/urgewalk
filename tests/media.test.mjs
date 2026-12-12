@@ -25,7 +25,7 @@ const server = createServer(async (req, res) => {
 });
 await new Promise((r) => server.listen(0, r));
 const base = `http://localhost:${server.address().port}/`;
-const pages = ['index', 'privacy', 'terms', 'support', 'helpers', 'premium', 'community', 'walk', 'breathe', 'ground', 'ride', '404'];
+const pages = ['index', 'privacy', 'terms', 'support', 'helpers', 'premium', 'community', 'walk', 'breathe', 'ground', '404'];
 let browser;
 try { browser = await chromium.launch({ channel: 'chrome' }); } catch { browser = await chromium.launch(); }
 const fails = [];
