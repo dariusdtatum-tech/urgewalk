@@ -55,7 +55,6 @@
       <details class="mob-menu">
         <summary>Sections</summary>
         <nav class="mob-sheet" aria-label="Mobile sections">
-          <a href="#wave">90s urge wave</a>
           <a href="#doors">Four doors</a>
           <a href="#evening">After five · 2:14 a.m.</a>
           <a href="#wrist">On your wrist</a>
@@ -75,7 +74,7 @@
 
 <main id="main" class="shell">
 
-  <!-- ==================== HERO: Lean Phone Screen 1 + Screen 2 Wave ==================== -->
+  <!-- ==================== HERO ==================== -->
   <section class="chamber hero" id="top" aria-labelledby="hero-h">
     <div class="hero-copy">
       <div>
@@ -90,8 +89,6 @@
             <svg width="14" height="17" viewBox="0 0 16 19" fill="currentColor" aria-hidden="true"><path d="M13.2 10.1c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3.1-1.7-1.3-.1-2.6.8-3.2.8-.7 0-1.7-.8-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.5-.1 0-2.4-.9-2.4-3.4zM11 3.8c.6-.7 1-1.7.9-2.8-.9 0-1.9.6-2.5 1.3-.5.6-1 1.7-.9 2.7 1 .1 1.9-.5 2.5-1.2z"/></svg>
             <span>Get on the App Store</span>
           </a>
-
-          <a class="btn-secondary" href="#wave" id="heroWaveAnchor">Sit through 90s ↓</a>
 
           <details class="qr-inline">
             <summary class="btn-secondary">Scan QR</summary>
@@ -152,8 +149,8 @@
       </div>
     </div>
 
-    <!-- Screen 2 on Phone / Bottom-Right on Desktop: Hand-Drawn 90-Second Ink Wave -->
-    <div class="hero-wave" id="wave" aria-label="90-second urge wave">
+    <!-- Phone only: the trust line under the hero (the desktop shows it above the title) -->
+    <div class="hero-trust">
       <div class="mobile-trust-bar">
         <span>For adults 18+</span>
         <span>·</span>
@@ -162,51 +159,6 @@
         <span>No account</span>
         <span>·</span>
         <span>On your devices</span>
-      </div>
-
-      <div class="wave-sill">
-        <div class="wave-top">
-          <p class="wave-phase" id="wavePhase" aria-live="polite">Urges often rise, peak and pass. Press Start and stay with this one for 90 seconds.</p>
-          <div class="wave-controls">
-            <div class="wave-btn-group">
-              <button type="button" class="btn-primary wave-start-btn js-only" id="waveStartBtn">Start</button>
-              <button type="button" class="chip-btn js-only" id="waveResetBtn" hidden>Reset</button>
-            </div>
-            <span class="wave-clock readout" id="waveClock">01:30</span>
-          </div>
-        </div>
-
-        <div class="wave-graph-wrap">
-          <svg class="wave-svg" viewBox="0 0 600 84" aria-hidden="true">
-            <line x1="6" y1="74" x2="594" y2="74" stroke="var(--line)" stroke-width="1"/>
-            <!-- Hand-drawn organic ink stroke rising from quiet water, cresting around 35s, settling flat -->
-            <path class="wave-ink" d="M 8.00 73.35 L 10.49 73.43 L 12.94 73.37 L 15.35 73.32 L 17.73 73.16 L 20.08 72.95 L 22.42 72.86 L 24.73 72.67 L 27.03 72.51 L 29.32 72.33 L 31.57 71.97 L 33.83 71.67 L 36.08 71.36 L 38.33 71.01 L 40.61 70.84 L 42.88 70.57 L 45.15 70.23 L 47.44 69.95 L 49.73 69.49 L 52.04 69.14 L 54.40 68.92 L 56.77 68.62 L 59.19 68.49 L 61.63 68.25 L 64.10 67.87 L 66.59 67.59 L 69.03 67.11 L 71.43 66.64 L 73.83 66.28 L 76.16 65.64 L 78.47 64.97 L 80.74 64.18 L 82.92 63.13 L 85.18 62.24 L 87.44 61.28 L 89.70 60.26 L 92.05 59.36 L 94.31 58.16 L 96.57 56.88 L 98.90 55.63 L 101.19 54.19 L 103.66 52.96 L 106.21 51.75 L 108.74 50.36 L 111.40 49.07 L 114.02 47.53 L 116.69 45.91 L 119.57 44.50 L 122.48 42.97 L 125.52 41.61 L 128.55 40.37 L 131.39 38.87 L 134.25 37.52 L 137.05 36.12 L 139.77 34.67 L 142.63 33.60 L 145.41 32.46 L 148.17 31.34 L 150.94 30.35 L 153.55 29.05 L 156.20 27.88 L 158.88 26.86 L 161.51 25.76 L 164.25 25.01 L 166.95 24.17 L 169.57 23.15 L 172.25 22.30 L 174.84 21.22 L 177.48 20.27 L 180.22 19.63 L 182.92 18.83 L 185.67 18.22 L 188.41 17.54 L 191.07 16.59 L 193.79 15.95 L 196.49 15.30 L 199.21 14.76 L 201.98 14.63 L 204.71 14.29 L 207.44 13.99 L 210.18 13.78 L 212.91 13.33 L 215.67 13.24 L 218.44 13.32 L 221.22 13.35 L 224.00 13.70 L 226.79 13.81 L 229.62 13.83 L 232.45 14.11 L 235.31 14.25 L 238.16 14.72 L 241.00 15.40 L 243.89 15.87 L 246.78 16.52 L 249.73 17.04 L 252.74 17.44 L 255.69 18.24 L 258.66 19.00 L 261.58 19.91 L 264.44 21.03 L 267.41 21.84 L 270.35 22.74 L 273.28 23.71 L 276.25 24.57 L 279.10 25.82 L 281.96 27.06 L 284.88 28.20 L 287.75 29.49 L 290.75 30.48 L 293.76 31.51 L 296.69 32.77 L 299.70 33.90 L 302.62 35.26 L 305.59 36.60 L 308.68 37.64 L 311.75 38.81 L 314.91 39.81 L 318.09 40.80 L 321.19 42.07 L 324.39 43.15 L 327.62 44.25 L 330.85 45.29 L 334.13 45.93 L 337.33 46.67 L 340.48 47.38 L 343.62 47.98 L 346.68 48.81 L 349.76 49.41 L 352.84 49.86 L 355.90 50.37 L 358.99 50.64 L 362.05 51.07 L 365.09 51.66 L 368.16 52.11 L 371.22 52.74 L 374.31 53.23 L 377.46 53.57 L 380.61 54.14 L 383.80 54.66 L 387.01 55.34 L 390.22 56.25 L 393.52 57.02 L 396.86 57.90 L 400.26 58.83 L 403.78 59.71 L 407.31 60.84 L 410.91 61.90 L 414.58 62.89 L 418.27 63.93 L 422.08 64.71 L 425.95 65.42 L 429.85 66.16 L 433.82 66.75 L 437.82 67.46 L 441.87 68.15 L 446.00 68.68 L 450.16 69.23 L 454.39 69.61 L 458.68 69.93 L 463.00 70.36 L 467.37 70.69 L 471.78 71.06 L 476.24 71.41 L 480.76 71.58 L 485.32 71.78 L 489.92 71.92 L 494.57 72.03 L 499.26 72.21 L 503.99 72.37 L 508.68 72.49 L 513.25 72.63 L 517.70 72.67 L 522.04 72.73 L 526.27 72.83 L 530.40 72.89 L 534.43 73.02 L 538.36 73.10 L 542.21 73.12 L 545.97 73.17 L 549.65 73.16 L 553.25 73.17 L 556.77 73.26 L 560.23 73.28 L 563.63 73.34 L 566.96 73.36 L 570.24 73.30 L 573.47 73.31 L 576.65 73.31 L 579.79 73.31 L 582.89 73.39 L 585.95 73.38 L 588.99 73.37 L 592.00 73.37 L 592.00 72.63 L 588.99 72.63 L 585.95 72.61 L 582.89 72.61 L 579.79 72.68 L 576.65 72.68 L 573.47 72.66 L 570.24 72.65 L 566.96 72.56 L 563.63 72.56 L 560.24 72.57 L 556.78 72.55 L 553.25 72.58 L 549.65 72.53 L 545.98 72.43 L 542.22 72.39 L 538.38 72.30 L 534.44 72.27 L 530.41 72.27 L 526.28 72.18 L 522.05 72.11 L 517.71 71.99 L 513.27 71.83 L 508.70 71.75 L 504.01 71.63 L 499.28 71.52 L 494.60 71.38 L 489.96 71.12 L 485.37 70.85 L 480.82 70.58 L 476.32 70.22 L 471.86 69.97 L 467.45 69.68 L 463.09 69.28 L 458.78 68.90 L 454.53 68.35 L 450.34 67.77 L 446.18 67.28 L 442.09 66.68 L 438.03 66.15 L 434.03 65.55 L 430.11 64.73 L 426.24 63.95 L 422.45 63.05 L 418.71 62.11 L 414.98 61.32 L 411.34 60.35 L 407.75 59.35 L 404.22 58.29 L 400.80 57.02 L 397.38 55.99 L 394.01 55.10 L 390.69 54.24 L 387.37 53.67 L 384.14 53.00 L 380.96 52.27 L 377.80 51.69 L 374.69 50.96 L 371.59 50.43 L 368.48 50.08 L 365.41 49.59 L 362.33 49.24 L 359.29 48.74 L 356.28 48.04 L 353.23 47.55 L 350.20 46.94 L 347.14 46.41 L 344.02 46.02 L 340.94 45.30 L 337.84 44.56 L 334.71 43.72 L 331.61 42.62 L 328.38 41.75 L 325.15 40.81 L 321.97 39.78 L 318.77 38.87 L 315.70 37.62 L 312.68 36.33 L 309.63 35.17 L 306.66 33.86 L 303.60 32.81 L 300.55 31.78 L 297.61 30.51 L 294.63 29.37 L 291.75 28.02 L 288.89 26.65 L 285.91 25.60 L 282.98 24.45 L 280.01 23.44 L 277.02 22.50 L 274.16 21.23 L 271.24 20.14 L 268.32 19.07 L 265.39 17.99 L 262.34 17.32 L 259.32 16.56 L 256.31 15.76 L 253.28 15.11 L 250.35 14.17 L 247.40 13.46 L 244.42 12.99 L 241.49 12.43 L 238.53 12.22 L 235.61 11.90 L 232.74 11.37 L 229.86 11.10 L 227.00 10.69 L 224.14 10.49 L 221.28 10.65 L 218.44 10.62 L 215.62 10.76 L 212.80 10.87 L 209.97 10.74 L 207.16 10.98 L 204.35 11.28 L 201.55 11.66 L 198.81 12.38 L 196.02 12.85 L 193.21 13.34 L 190.43 13.98 L 187.59 14.46 L 184.85 15.30 L 182.16 16.25 L 179.44 17.06 L 176.80 18.08 L 174.07 18.84 L 171.32 19.51 L 168.65 20.47 L 165.94 21.31 L 163.30 22.39 L 160.70 23.61 L 157.99 24.55 L 155.30 25.62 L 152.56 26.61 L 149.76 27.53 L 147.09 28.82 L 144.37 30.06 L 141.63 31.35 L 138.91 32.77 L 136.02 33.89 L 133.13 35.13 L 130.26 36.49 L 127.29 37.79 L 124.44 39.43 L 121.52 41.03 L 118.54 42.49 L 115.71 44.04 L 112.85 45.34 L 110.12 46.69 L 107.58 48.24 L 105.04 49.63 L 102.65 51.13 L 100.29 52.55 L 97.85 53.68 L 95.53 54.92 L 93.21 56.04 L 90.95 57.14 L 88.82 58.44 L 86.63 59.50 L 84.44 60.51 L 82.26 61.46 L 79.99 62.12 L 77.78 62.90 L 75.57 63.66 L 73.32 64.30 L 71.07 65.04 L 68.74 65.52 L 66.35 65.81 L 63.90 66.13 L 61.41 66.27 L 58.97 66.59 L 56.57 67.04 L 54.19 67.35 L 51.85 67.77 L 49.52 68.07 L 47.20 68.27 L 44.92 68.65 L 42.65 68.99 L 40.40 69.37 L 38.17 69.85 L 35.92 70.14 L 33.67 70.45 L 31.42 70.73 L 29.15 70.93 L 26.90 71.27 L 24.62 71.59 L 22.33 71.83 L 20.02 72.11 L 17.68 72.23 L 15.30 72.33 L 12.91 72.47 L 10.47 72.53 L 8.00 72.65 Z"/>
-            <path id="waveTrack" class="wave-track" d="M 8 73 C 28 73, 44 69, 64 67 C 84 65, 98 54, 122 42 C 146 30, 166 22, 188 16 C 210 10, 232 11, 256 17 C 280 23, 302 35, 328 43 C 354 51, 376 50, 404 59 C 432 68, 466 71, 504 72 C 542 73, 568 73, 592 73"/>
-            <path id="waveProg" class="wave-progress" d="M 8 73 C 28 73, 44 69, 64 67 C 84 65, 98 54, 122 42 C 146 30, 166 22, 188 16 C 210 10, 232 11, 256 17 C 280 23, 302 35, 328 43 C 354 51, 376 50, 404 59 C 432 68, 466 71, 504 72 C 542 73, 568 73, 592 73"/>
-            <circle id="waveBead" class="wave-bead" cx="8" cy="73" r="5"/>
-          </svg>
-          <input type="range" class="wave-scrub" id="waveScrub" min="0" max="90" value="0" aria-label="Scrub through the 90-second wave">
-        </div>
-
-        <div class="wave-labels">
-          <span>Start</span>
-          <span>Crest</span>
-          <span>Ebbing</span>
-          <span>Passed</span>
-        </div>
-
-        <noscript>
-          <p class="nojs-wave-note">The 90-second ride needs JavaScript to run. The wave above still shows the shape of one: it rises, peaks and falls.</p>
-        </noscript>
-
-        <div class="wave-checkin" id="waveCheckin">
-          <span id="checkinReply">What did the urge do?</span>
-          <div class="checkin-btns">
-            <button type="button" class="chip-btn" data-outcome="passed">Passed</button>
-            <button type="button" class="chip-btn" data-outcome="eased">Eased</button>
-            <button type="button" class="chip-btn" data-outcome="stayed">Stayed</button>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -815,141 +767,7 @@
     });
   }
 
-  // 4. 90-Second Ink Wave (Wall-clock + Scrubbable)
-  const heroWaveAnchor = document.getElementById('heroWaveAnchor');
-  const waveStartBtn = document.getElementById('waveStartBtn');
-  const waveResetBtn = document.getElementById('waveResetBtn');
-  const wavePhase = document.getElementById('wavePhase');
-  const waveClock = document.getElementById('waveClock');
-  const waveTrack = document.getElementById('waveTrack');
-  const waveProg = document.getElementById('waveProg');
-  const waveBead = document.getElementById('waveBead');
-  const waveScrub = document.getElementById('waveScrub');
-  const waveCheckin = document.getElementById('waveCheckin');
-  const checkinReply = document.getElementById('checkinReply');
-
-  const IDLE_WAVE_LINE = 'Urges often rise, peak and pass. Press Start and stay with this one for 90 seconds.';
-
-  let totalLen = 620;
-  if (waveTrack && waveTrack.getTotalLength) {
-    totalLen = waveTrack.getTotalLength();
-    waveProg.style.strokeDasharray = String(totalLen);
-    waveProg.style.strokeDashoffset = String(totalLen);
-  }
-
-  let waveRAF = null;
-  let waveRunning = false;
-  let waveElapsed = 0;
-  let waveLastTs = 0;
-
-  const formatSec = (rem) => {
-    const s = Math.max(0, Math.ceil(rem));
-    const m = Math.floor(s / 60);
-    const sec = s % 60;
-    return String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
-  };
-
-  const phaseLineFor = (sec) => {
-    if (sec <= 0.05) return IDLE_WAVE_LINE;
-    if (sec < 22) return 'It’s rising. Let it. You don’t have to do anything with it.';
-    if (sec < 32) return 'Nearly at the top. This is often the hardest part.';
-    if (sec < 46) return 'The peak. It may feel like it will stay. Keep breathing.';
-    if (sec < 70) return 'Past the peak. Notice how it feels now, next to a moment ago.';
-    if (sec < 90) return 'Nearly ninety seconds. Stay a little longer.';
-    return 'Ninety seconds. You stayed with it.';
-  };
-
-  const paintWave = (sec) => {
-    const clamped = Math.min(90, Math.max(0, sec));
-    const ratio = clamped / 90;
-    if (waveClock) waveClock.textContent = formatSec(90 - clamped);
-    if (wavePhase) wavePhase.textContent = phaseLineFor(clamped);
-    if (waveScrub) waveScrub.value = String(Math.round(clamped));
-    if (waveProg) waveProg.style.strokeDashoffset = String(totalLen * (1 - ratio));
-    if (waveTrack && waveTrack.getPointAtLength && waveBead) {
-      const pt = waveTrack.getPointAtLength(totalLen * ratio);
-      waveBead.setAttribute('cx', pt.x.toFixed(1));
-      waveBead.setAttribute('cy', pt.y.toFixed(1));
-    }
-    if (waveResetBtn) waveResetBtn.hidden = clamped <= 0.05;
-    if (clamped >= 90) {
-      waveRunning = false;
-      if (waveStartBtn) waveStartBtn.textContent = 'Ride another';
-      if (waveCheckin) waveCheckin.classList.add('is-open');
-    }
-  };
-
-  const stepWave = (ts) => {
-    if (!waveRunning) return;
-    if (!waveLastTs) waveLastTs = ts;
-    const dt = (ts - waveLastTs) / 1000;
-    waveLastTs = ts;
-    waveElapsed = Math.min(90, waveElapsed + dt);
-    paintWave(waveElapsed);
-    if (waveRunning) waveRAF = requestAnimationFrame(stepWave);
-  };
-
-  const startOrPauseWave = () => {
-    if (waveElapsed >= 90) {
-      waveElapsed = 0;
-      if (waveCheckin) waveCheckin.classList.remove('is-open');
-    }
-    waveRunning = !waveRunning;
-    if (waveRunning) {
-      waveLastTs = 0;
-      if (waveStartBtn) waveStartBtn.textContent = 'Pause';
-      waveRAF = requestAnimationFrame(stepWave);
-    } else {
-      if (waveRAF) cancelAnimationFrame(waveRAF);
-      if (waveStartBtn) waveStartBtn.textContent = waveElapsed > 0 ? 'Resume' : 'Start';
-    }
-  };
-
-  if (waveStartBtn) waveStartBtn.addEventListener('click', startOrPauseWave);
-
-  if (waveResetBtn) {
-    waveResetBtn.addEventListener('click', () => {
-      if (waveRAF) cancelAnimationFrame(waveRAF);
-      waveRunning = false;
-      waveElapsed = 0;
-      if (waveCheckin) waveCheckin.classList.remove('is-open');
-      if (waveStartBtn) waveStartBtn.textContent = 'Start';
-      paintWave(0);
-    });
-  }
-
-  if (heroWaveAnchor) {
-    heroWaveAnchor.addEventListener('click', () => {
-      if (window.matchMedia('(min-width: 960px)').matches && !waveRunning && waveElapsed === 0) {
-        startOrPauseWave();
-      }
-    });
-  }
-
-  if (waveScrub) {
-    waveScrub.addEventListener('input', () => {
-      waveRunning = false;
-      if (waveRAF) cancelAnimationFrame(waveRAF);
-      waveElapsed = Number(waveScrub.value);
-      if (waveStartBtn) waveStartBtn.textContent = waveElapsed >= 90 ? 'Ride another' : (waveElapsed > 0 ? 'Resume' : 'Start');
-      paintWave(waveElapsed);
-    });
-  }
-
-  document.querySelectorAll('[data-outcome]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('[data-outcome]').forEach((b) => b.classList.remove('is-active'));
-      btn.classList.add('is-active');
-      const o = btn.dataset.outcome;
-      if (checkinReply) {
-        checkinReply.textContent = o === 'stayed'
-          ? 'Still heavy? Try one slow breath below, or reach 988 Lifeline if you need support.'
-          : 'Noted right here only (never sent anywhere).';
-      }
-    });
-  });
-
-  // 5. Four Doors Tabs
+  // 4. Four Doors Tabs
   const doorTabs = document.querySelectorAll('.door-tab');
   const doorPanels = document.querySelectorAll('.door-panel');
   const activateDoor = (key) => {
@@ -962,7 +780,7 @@
     tab.addEventListener('click', () => activateDoor(tab.dataset.door));
   });
 
-  // 6. Stillroom-style Radial 4-3-6 Single Breath Pacer in Door 02
+  // 5. Stillroom-style Radial 4-3-6 Single Breath Pacer in Door 02
   const breathDial = document.getElementById('breathDial');
   const breathRing = document.getElementById('breathRing');
   const breathPhase = document.getElementById('breathPhase');
@@ -1030,7 +848,7 @@
     });
   }
 
-  // 7. Apple Watch Screen Switcher
+  // 6. Apple Watch Screen Switcher
   const watchFaceImg = document.getElementById('watchFaceImg');
   document.querySelectorAll('[data-wface]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1041,7 +859,7 @@
     });
   });
 
-  // 8. Private Record Vault Switcher (100% 1:1 Places, Day & Evening Stills/Loops)
+  // 7. Private Record Vault Switcher (100% 1:1 Places, Day & Evening Stills/Loops)
   const vaultBackdrops = {
     journal:   { base: 'shelter', hasVideo: true,  cabinsCrop: false },
     history:   { base: 'outlook', hasVideo: true,  cabinsCrop: false },
@@ -1079,7 +897,7 @@
     btn.addEventListener('click', () => activateVault(btn.dataset.vault));
   });
 
-  // 9. 1.0 Paper Preview Pills
+  // 8. 1.0 Paper Preview Pills
   const syncPaperPills = () => {
     const p = root.getAttribute('data-paper') || 'site';
     document.querySelectorAll('[data-setpaper]').forEach((b) => {
