@@ -344,9 +344,9 @@ html:not(.js) video.loop-vid { display: none !important; }
 .brand-icon {
   width: 26px;
   height: 26px;
-  border-radius: 7px;
+  border-radius: 6px;
   border: 1px solid var(--line-strong);
-  background: #e8dec9;
+  background: transparent;
   object-fit: cover;
 }
 
@@ -662,35 +662,11 @@ html:not(.js) video.loop-vid { display: none !important; }
   z-index: 1;
 }
 
-/* Crop Sheltered Coast below the ~31% cliff red lifebuoy at all aspect ratios */
-/* Day: framed from the top, so Home's coast shows the whole picture looking up: the house, the green slope,
-   the rocks, and as much cove water as the card's shape allows (founder, 9 Dec 2026: "I thought we would see more
-   of the whole picture looking up"; D348 option B). The red lifebuoy is painted out of the site's web copies
-   (plate-coast-clean.jpg, plate-coast-hero.mp4) so the frame can sit this high. Claude, 10 Dec 2026. */
-.is-coast-crop img,
-.is-coast-crop video {
-  object-position: 50% 4%;
+/* Sheltered Coast framing (1.0.1 rocky headland by day, twilight coast by evening) */
+html[data-light="day"] .is-coast-crop img.is-day,
+html[data-light="day"] .is-coast-crop video {
+  object-position: 50% 42%;
 }
-/* Modern browsers: start the picture a set way down, chosen by the card's shape, so tall cards show house to
-   water and wide cards keep the slope and rocks instead of zooming into the house. */
-@supports (width: 1cqw) {
-  .is-coast-crop { container-type: size; --coast-start: 0.02; }
-  html[data-light="day"] .is-coast-crop img.is-day,
-  html[data-light="day"] .is-coast-crop video {
-    inset: auto;
-    left: 0;
-    top: calc(-1 * var(--coast-start) * 100cqw * 2796 / 1290);
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1290 / 2796;
-    object-fit: cover;
-    object-position: 50% 50%;
-  }
-  @container (min-aspect-ratio: 1/1) { .is-coast-crop img, .is-coast-crop video { --coast-start: 0.035; } }
-  @container (min-aspect-ratio: 7/5) { .is-coast-crop img, .is-coast-crop video { --coast-start: 0.06; } }
-}
-
-/* Evening coast has no lifebuoy: show the dusk sky meeting the sea, not the foreground rocks */
 html[data-light="evening"] .is-coast-crop img.is-evening,
 html[data-light="evening"] .is-coast-crop video {
   object-position: 50% 46%;

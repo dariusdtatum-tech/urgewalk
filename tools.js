@@ -28,6 +28,9 @@
   const toggle = document.getElementById('lightToggle');
   if (toggle) toggle.addEventListener('click', () => apply(root.dataset.light === 'day' ? 'evening' : 'day'));
   apply(root.dataset.light === 'day' ? 'day' : 'evening');
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') document.querySelectorAll('details.mob-menu[open]').forEach((d) => { d.open = false; });
+  });
 
   // ---------- Breathe: 4 in, 3 hold, 6 out, five times ----------
   const P = [['in', 'Breathe in', 4000], ['hold', 'Hold', 3000], ['out', 'Breathe out', 6000]];
