@@ -16,7 +16,7 @@ The public pre-launch site for Urge Walk at **https://urgewalk.app** (GitHub Pag
 - `ride.html` was removed on 12 Dec 2026 (D412: no gimmicks on the site); the web tools are Walk, Breathe and Ground.
 - `breathe.html`, `ground.html` — free tools; `tools.json` holds the breath timings and the grounding steps (shared with the app's wording).
 - `support.html`, `privacy.html`, `terms.html`, `helpers.html`, `premium.html` — reading pages. Privacy, Terms and Support are linked from the app: never rename them.
-- `assets/places/` — web-size place crops (Unsplash+, credited in the footer; built by the app repo's `scripts/island/build-site-images.py`). `assets/screens/` — captures of the current app with sample data. `assets/og.jpg` — the link-sharing image.
+- `assets/places/` — web-size place crops (Unsplash+, credited in the footer; built by the app repo's `scripts/island/build-site-images.py`). `assets/screens/` — captures of the current app with sample data. `assets/share/og-*.jpg` — the link-sharing pictures for Home, Walk, Breathe and Ground, built by `node scripts/build-share-images.mjs` from each page's own daylight photograph (the old `assets/og.jpg` said "Coming soon" and is gone). Keep the `og:` tags and `canonical` link when a page's head is rebuilt; the 11 Dec 2026 rebuild dropped them by accident.
 - `scripts/check-hidden-unicode.sh` — CI guard.
 
 ## "Make it better" rounds (Nov 9 2026)
