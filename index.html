@@ -511,10 +511,6 @@
           <strong><span>You · The Cottage</span><span class="num" style="font-size:12px;font-family:var(--mono);color:var(--sea);">04</span></strong>
           <span>Written, photo, or voice reasons (lockable with Face ID or passcode), trusted contacts, and local backups. Helplines stay one tap away even when the app is locked, and Ride it out can open without unlocking your journal. Hide the sections you don’t use.</span>
         </button>
-        <button type="button" class="vault-btn" role="tab" aria-selected="false" data-vault="community">
-          <strong><span>Community · The Dune Cabins</span><span class="num" style="font-size:12px;font-family:var(--mono);color:var(--sea);">05</span></strong>
-          <span>A quiet, optional 18+ Discord space where members help vote on where Urge Walk goes next. Urge Walk shares no data with it.</span>
-        </button>
       </div>
 
       <div class="vault-preview">
@@ -568,17 +564,6 @@
             </div>
           </div>
           <div class="vault-caption">The Cottage · Lock Urge Walk, your journal, or your reasons with Face ID or passcode. Trusted contacts open your own Messages app pre-addressed.</div>
-        </div>
-
-        <div class="vault-card" data-vcard="community">
-          <div class="iphone-frame">
-            <span class="iphone-island" aria-hidden="true"></span>
-            <div class="iphone-screen">
-              <img class="is-day" src="./assets/app/community-day.jpg" alt="Urge Walk Community screen by day" loading="lazy">
-              <img class="is-evening" src="./assets/app/community-evening.jpg" alt="Urge Walk Community screen at evening" loading="lazy">
-            </div>
-          </div>
-          <div class="vault-caption">The Dune Cabins · Optional 18+ Discord space. Discord's own terms apply, and Urge Walk shares no data with it.</div>
         </div>
       </div>
     </div>
@@ -680,7 +665,7 @@
       <a href="./walk.html">Walk</a>
       <a href="./breathe.html">Breathe</a>
       <a href="./ground.html">Ground</a>
-      <a href="./community.html">Community</a>
+
       <a href="./helpers.html">For helpers</a>
       <a href="./premium.html">Premium</a>
       <a href="./privacy.html">Privacy</a>
@@ -869,7 +854,7 @@
     history:   { base: 'outlook', hasVideo: true,  cabinsCrop: false, dayAlt: 'A lone oak tree on a sunlit hill', eveAlt: 'Mountain peaks and meadow grass at dusk' },
     progress:  { base: 'trail',   hasVideo: false, cabinsCrop: false, dayAlt: 'A dirt track over a sunlit rise', eveAlt: 'A boardwalk over a dusk meadow toward pines' },
     you:       { base: 'cottage', hasVideo: false, cabinsCrop: false, dayAlt: 'The Cottage, a small house by the water', eveAlt: 'The Cottage by the water at dusk' },
-    community: { base: 'cabins',  hasVideo: false, cabinsCrop: true,  dayAlt: 'Four wooden cabins on a sandy dune', eveAlt: 'Four dune cabins under twilight sky' }
+
   };
   const vaultBackdrop = document.getElementById('vaultBackdrop');
   const vaultBgDay = document.getElementById('vaultBgDay');
@@ -918,7 +903,7 @@
   });
   syncPaperPills();
 
-  // Optional query params for preview/testing (?door=breathe&vault=community)
+  // Optional query params for preview/testing (?door=breathe&vault=journal)
   const q = new URLSearchParams(location.search);
   const doorQ = q.get('door');
   const vaultQ = q.get('vault');
